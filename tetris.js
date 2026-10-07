@@ -130,14 +130,15 @@
   function sweep() {
     let linesCleared = 0;
 
-    outer: for (let y = ROWS - 1; y >= 0; --y) {
-      for (let x = 0; x < COLUMNS; ++x) {
-        if (arena[y][x] === 0) continue outer;
+    for (let y = ROWS - 1; y >= 0;) {
+      if (arena[y].every(cell => cell !== 0)) {
+        // Recheck this index because the row above shifts into it.
+        arena.splice(y, 1);
+        arena.unshift(new Array(COLUMNS).fill(0));
+        ++linesCleared;
+      } else {
+        --y;
       }
-      // Remove this row
-      arena.splice(y, 1); // take row out
-      arena.unshift(new Array(COLUMNS).fill(0)); // add empty row at top
-      ++linesCleared;
     }
 
     // Score based on lines cleared
