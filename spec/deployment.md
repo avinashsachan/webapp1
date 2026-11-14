@@ -1,7 +1,7 @@
 # Spec: Deployment
 
-This spec covers how the application is packaged and delivered. There are two
-targets: a local Nginx container and GitHub Pages.
+This spec covers how the application is packaged and delivered. Targets are a
+local development server, a local Nginx container, and GitHub Pages.
 
 ## 1. Container (Podman / Docker)
 
@@ -9,9 +9,10 @@ targets: a local Nginx container and GitHub Pages.
 
 - Base image: `nginx:1.27-alpine`.
 - The Dockerfile copies an **explicit list** of files into `/usr/share/nginx/html/`:
-  `index.html`, `cal.html`, `timestamp.html`, `base64.html`, `json-yaml.html`,
-  `snake.html`, `tetris.html`, `styles.css`, `script.js`, `timestamp.js`,
-  `base64.js`, `json-yaml.js`, `snake.js`, `tetris.js`.
+  `index.html`, `cal.html`, `prompt-calculator.html`, `timestamp.html`,
+  `base64.html`, `json-yaml.html`, `snake.html`, `tetris.html`, `styles.css`,
+  `script.js`, `prompt-calculator.js`, `timestamp.js`, `base64.js`,
+  `json-yaml.js`, `snake.js`, `tetris.js`.
 - Port `80` is exposed.
 
 > **Maintenance rule:** a new page or script must be added to this `COPY` list.
@@ -41,8 +42,8 @@ Steps:
 
 - `bash build.sh` completes without error when the runtime is available.
 - `http://localhost:8080` returns the hub page.
-- Each HTML page (`index.html`, `cal.html`, `timestamp.html`, `base64.html`,
-  `json-yaml.html`, `snake.html`, `tetris.html`) returns HTTP 200 from the container.
+- Each HTML page (`index.html`, `cal.html`, `prompt-calculator.html`, `timestamp.html`,
+  `base64.html`, `json-yaml.html`, `snake.html`, `tetris.html`) returns HTTP 200 from the container.
   The `spec/` directory is not served, so it is not expected to return 200.
 - Running `build.sh` twice replaces the container without manual cleanup.
 
@@ -69,7 +70,7 @@ Steps:
 
 Concurrency group `github-pages` cancels in-progress runs when a new one starts.
 
-### 2.2 Maintenance rule
+### 3.2 Maintenance rule
 
 - Pages copies files by pattern (`*.html`, `*.js`, `styles.css`). New HTML and JS
   files are picked up automatically. Any new stylesheet or asset folder must be

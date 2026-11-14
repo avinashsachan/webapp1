@@ -1,7 +1,8 @@
 # GNOC Suite — Agent Guide
 
-GNOC Suite is a static browser app: a tools hub, a calculator, a Unix time
-converter, a Base64 converter, a JSON ↔ YAML converter, and two games (Snake,
+GNOC Suite is a static browser app: a tools hub, a calculator, a prompt-based
+arithmetic calculator, a Unix time converter, a Base64 converter, a JSON ↔ YAML
+converter, and two games (Snake,
 Tetris). It is plain HTML, CSS, and browser JavaScript. It is served by Nginx in a
 container, and by GitHub Pages on pushes to `main`.
 
@@ -18,6 +19,7 @@ container, and by GitHub Pages on pushes to `main`.
 | --- | --- |
 | `index.html` | Developer Tools Hub: cards for every tool and game |
 | `cal.html`, `script.js` | Calculator |
+| `prompt-calculator.html`, `prompt-calculator.js` | Prompt-based arithmetic calculator |
 | `timestamp.html`, `timestamp.js` | Unix Time converter |
 | `base64.html`, `base64.js` | Base64 encoder/decoder |
 | `json-yaml.html`, `json-yaml.js` | JSON ↔ YAML converter (includes a small YAML subset parser) |
@@ -34,9 +36,9 @@ container, and by GitHub Pages on pushes to `main`.
 
 Specs live in [`spec/`](spec/). Start with the [spec index](spec/README.md).
 Each page has a spec: [hub](spec/hub.md), [calculator](spec/calculator.md),
-[Unix time](spec/unix-time.md), [Base64](spec/base64.md),
-[JSON/YAML](spec/json-yaml.md), [Snake](spec/snake.md), [Tetris](spec/tetris.md),
-and [deployment](spec/deployment.md). The [product overview](spec/spec.md) covers the whole app.
+[Prompt Calculator](spec/prompt-calculator.md), [Unix time](spec/unix-time.md),
+[Base64](spec/base64.md), [JSON/YAML](spec/json-yaml.md), [Snake](spec/snake.md),
+[Tetris](spec/tetris.md), and [deployment](spec/deployment.md). The [product overview](spec/spec.md) covers the whole app.
 
 When behavior changes, update the matching spec in the same change.
 

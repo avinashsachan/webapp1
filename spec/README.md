@@ -10,12 +10,13 @@ It includes the product-level overview and a spec for each page of the applicati
 | [spec.md](spec.md) | Product-level overview | All application files |
 | [hub.md](hub.md) | Developer Tools Hub (`index.html`) | `index.html`, `styles.css` |
 | [calculator.md](calculator.md) | Calculator (`cal.html`) | `cal.html`, `script.js` |
+| [prompt-calculator.md](prompt-calculator.md) | Prompt Calculator (`prompt-calculator.html`) | `prompt-calculator.html`, `prompt-calculator.js` |
 | [unix-time.md](unix-time.md) | Unix Time converter (`timestamp.html`) | `timestamp.html`, `timestamp.js` |
 | [base64.md](base64.md) | Base64 encoder/decoder (`base64.html`) | `base64.html`, `base64.js` |
 | [json-yaml.md](json-yaml.md) | JSON ↔ YAML converter (`json-yaml.html`) | `json-yaml.html`, `json-yaml.js` |
 | [snake.md](snake.md) | Snake game (`snake.html`) | `snake.html`, `snake.js` |
 | [tetris.md](tetris.md) | Tetris game (`tetris.html`) | `tetris.html`, `tetris.js` |
-| [deployment.md](deployment.md) | Container and GitHub Pages delivery | `Dockerfile`, `build.sh`, `.github/workflows/pages.yml` |
+| [deployment.md](deployment.md) | Local server, container, and GitHub Pages delivery | `run-local.sh`, `Dockerfile`, `build.sh`, `.github/workflows/pages.yml` |
 
 ## Shared requirements
 

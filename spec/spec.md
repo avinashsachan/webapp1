@@ -26,7 +26,14 @@ The calculator must:
 - Prevent invalid input from producing an unhandled error.
 - Support the calculator buttons and equivalent keyboard input.
 
-### 3.2 Unix timestamp tool
+### 3.2 Prompt calculator
+
+- Accept arithmetic expressions typed as text and display their numeric result.
+- Support addition, subtraction, multiplication, division, remainder, exponentiation, unary signs, and parentheses with standard precedence.
+- Reject invalid expressions and division or remainder by zero without evaluating arbitrary JavaScript.
+- Perform calculations entirely in the browser.
+
+### 3.3 Unix timestamp tool
 
 The timestamp tool must:
 
@@ -36,7 +43,7 @@ The timestamp tool must:
 - Clearly identify the expected timestamp unit and date format.
 - Surface invalid or incomplete input to the user.
 
-### 3.3 Base64 tool
+### 3.4 Base64 tool
 
 The Base64 tool must:
 
@@ -47,7 +54,7 @@ The Base64 tool must:
 - Surface encoding/decoding errors (e.g. invalid characters, malformed Base64).
 - Allow one-click copying of the converted result.
 
-### 3.4 JSON/YAML tool
+### 3.5 JSON/YAML tool
 
 The JSON-to-YAML tool must:
 
@@ -56,10 +63,10 @@ The JSON-to-YAML tool must:
 - Convert common YAML mappings, arrays, and scalar values back to formatted JSON.
 - Allow one-click copying of the converted result.
 
-### 3.5 Navigation
+### 3.6 Navigation
 
-The application must provide navigation across all tools (calculator, timestamp,
-Base64, and JSON/YAML). The active tool must be visually distinguishable.
+The application must provide navigation across all tools (calculator, prompt
+calculator, timestamp, Base64, and JSON/YAML). The active tool must be visually distinguishable.
 
 ## 4. User interface requirements
 
@@ -95,6 +102,7 @@ The default image and container name is `gnoc-suite`. The default URL is
 
 - The tools hub page loads at `/` (`index.html`) displaying all available utilities as interactive cards.
 - The calculator page loads at `/cal.html` and performs the supported arithmetic operations.
+- The prompt calculator page loads at `/prompt-calculator.html` and evaluates supported expressions without executing arbitrary code.
 - The timestamp page loads at `/timestamp.html` and performs both conversion directions.
 - The Base64 page loads at `/base64.html` and performs encoding and decoding.
 - The JSON/YAML page loads at `/json-yaml.html` and performs both conversion directions.
