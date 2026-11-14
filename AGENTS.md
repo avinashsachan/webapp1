@@ -26,6 +26,7 @@ container, and by GitHub Pages on pushes to `main`.
 | `styles.css` | Shared styling for all pages |
 | `Dockerfile` | `nginx:1.27-alpine` image with an explicit list of served files |
 | `build.sh` | Builds the image and runs the container |
+| `run-local.sh` | Serves the app locally with Python's standard-library HTTP server |
 | `.github/workflows/pages.yml` | Deploys `*.html`, `*.js`, and `styles.css` to GitHub Pages |
 | `spec/` | Product and page specifications. Not served or copied into the image |
 
@@ -88,7 +89,8 @@ against its spec. Syntax and build checks do not prove the behavior works.
 
 ## Run locally
 
-Open `index.html` in a browser, or serve the folder with any static file server.
+Run `./run-local.sh` (requires Python 3) and open `http://localhost:8080`.
+Set `PORT` to use a different port, for example `PORT=9090 ./run-local.sh`.
 
 ## Run in a container
 

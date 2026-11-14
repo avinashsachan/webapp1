@@ -46,7 +46,14 @@ Steps:
   The `spec/` directory is not served, so it is not expected to return 200.
 - Running `build.sh` twice replaces the container without manual cleanup.
 
-## 2. GitHub Pages
+## 2. Local development server (`run-local.sh`)
+
+- `./run-local.sh` serves the repository root using Python 3's standard-library HTTP server.
+- The default address is `http://localhost:8080`; set `PORT` to change the port.
+- The server binds to `127.0.0.1` and serves files relative to the script's directory.
+- No container, package installation, or build step is required.
+
+## 3. GitHub Pages
 
 ### 2.1 Workflow
 
@@ -69,7 +76,7 @@ Concurrency group `github-pages` cancels in-progress runs when a new one starts.
   added to the workflow.
 - The Dockerfile does not use patterns, so it needs explicit updates (see 1.1).
 
-## 3. Non-goals
+## 4. Non-goals
 
 - No build step, bundler, or minifier.
 - No server-side rendering or runtime configuration.
