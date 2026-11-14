@@ -652,7 +652,7 @@
       case 'ArrowLeft':
       case 'ArrowRight':
       case ' ':
-        keys[' '] = false;
+        keys[event.key] = false;
         break;
     }
   }
