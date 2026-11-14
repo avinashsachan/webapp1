@@ -178,7 +178,7 @@
     }
     
     // Shooting
-    if (keys.Space && player.shootCooldown <= 0) {
+    if (keys[' '] && player.shootCooldown <= 0) {
       createBullet(player.x + PLAYER_WIDTH, player.y + PLAYER_HEIGHT / 2);
       player.shootCooldown = player.maxShootCooldown;
     }
@@ -615,7 +615,7 @@
     ArrowDown: false,
     ArrowLeft: false,
     ArrowRight: false,
-    Space: false
+    ' ': false
   };
 
   function handleKeyDown(event) {
@@ -652,7 +652,7 @@
       case 'ArrowLeft':
       case 'ArrowRight':
       case ' ':
-        keys[event.key] = false;
+        keys[' '] = false;
         break;
     }
   }
