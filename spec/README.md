@@ -16,6 +16,7 @@ It includes the product-level overview and a spec for each page of the applicati
 | [json-yaml.md](json-yaml.md) | JSON ↔ YAML converter (`json-yaml.html`) | `json-yaml.html`, `json-yaml.js` |
 | [snake.md](snake.md) | Snake game (`snake.html`) | `snake.html`, `snake.js` |
 | [tetris.md](tetris.md) | Tetris game (`tetris.html`) | `tetris.html`, `tetris.js` |
+| [space-impact.md](space-impact.md) | Space Impact game (`space-impact.html`) | `space-impact.html`, `space-impact.js` |
 | [deployment.md](deployment.md) | Local server, container, and GitHub Pages delivery | `run-local.sh`, `Dockerfile`, `build.sh`, `.github/workflows/pages.yml` |
 
 ## Shared requirements
