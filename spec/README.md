@@ -17,6 +17,7 @@ It includes the product-level overview and a spec for each page of the applicati
 | [snake.md](snake.md) | Snake game (`snake.html`) | `snake.html`, `snake.js` |
 | [tetris.md](tetris.md) | Tetris game (`tetris.html`) | `tetris.html`, `tetris.js` |
 | [space-impact.md](space-impact.md) | Space Impact game (`space-impact.html`) | `space-impact.html`, `space-impact.js` |
+| [tictactoe.md](tictactoe.md) | Tic-Tac-Toe game (`tictactoe.html`) | `tictactoe.html`, `tictactoe.js` |
 | [deployment.md](deployment.md) | Local server, container, and GitHub Pages delivery | `run-local.sh`, `Dockerfile`, `build.sh`, `.github/workflows/pages.yml` |
 
 ## Shared requirements

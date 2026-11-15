@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10131a" />
+    <title>GNOC Suite — Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="dashboard" aria-label="Tic-Tac-Toe Game">
+        <header class="dashboard-header">
+          <div class="dashboard-header-top">
+            <div>
+              <p class="eyebrow">GNOC SUITE / 09</p>
+              <h1 class="dashboard-title">Tic-Tac-Toe</h1>
+              <p class="dashboard-desc">
+                Two players take turns on the same device. Get three in a row to win.
+              </p>
+            </div>
+            <nav class="tool-nav" aria-label="Tools">
+              <a href="index.html">Home</a>
+            </nav>
+          </div>
+        </header>
+
+        <div class="game-container">
+          <p class="ttt-status" id="status" aria-live="polite">X's turn</p>
+
+          <div class="ttt-board" id="board" role="group" aria-label="Tic-tac-toe board"></div>
+
+          <div class="score-panel">
+            <span>X: <span id="xWins">0</span></span>
+            <span>Draws: <span id="draws">0</span></span>
+            <span>O: <span id="oWins">0</span></span>
+          </div>
+          <div class="score-panel">
+            <span></span>
+            <div class="score-panel-actions">
+              <button class="game-button" id="restartBtn" type="button">New round</button>
+              <button class="game-button" id="resetBtn" type="button">Reset scores</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="tictactoe.js"></script>
+  </body>
+</html>

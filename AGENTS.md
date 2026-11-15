@@ -24,6 +24,7 @@ container, and by GitHub Pages on pushes to `main`.
 | `base64.html`, `base64.js` | Base64 encoder/decoder |
 | `json-yaml.html`, `json-yaml.js` | JSON ↔ YAML converter (includes a small YAML subset parser) |
 | `snake.html`, `snake.js` | Snake game (canvas) |
+| `tictactoe.html`, `tictactoe.js` | Tic-Tac-Toe game (two players, DOM grid) |
 | `tetris.html`, `tetris.js` | Tetris game (canvas) |
 | `styles.css` | Shared styling for all pages |
 | `Dockerfile` | `nginx:1.27-alpine` image with an explicit list of served files |
@@ -38,7 +39,7 @@ Specs live in [`spec/`](spec/). Start with the [spec index](spec/README.md).
 Each page has a spec: [hub](spec/hub.md), [calculator](spec/calculator.md),
 [Prompt Calculator](spec/prompt-calculator.md), [Unix time](spec/unix-time.md),
 [Base64](spec/base64.md), [JSON/YAML](spec/json-yaml.md), [Snake](spec/snake.md),
-[Tetris](spec/tetris.md), and [deployment](spec/deployment.md). The [product overview](spec/spec.md) covers the whole app.
+[Tetris](spec/tetris.md), [Tic-Tac-Toe](spec/tictactoe.md), and [deployment](spec/deployment.md). The [product overview](spec/spec.md) covers the whole app.
 
 When behavior changes, update the matching spec in the same change.
 
