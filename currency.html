@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10131a" />
+    <title>GNOC Suite — Currency</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="calculator converter" aria-label="Currency converter">
+        <header class="calculator-header">
+          <div>
+            <p class="eyebrow">GNOC / 07</p>
+            <h1>Currency</h1>
+          </div>
+          <nav class="tool-nav" aria-label="Tools">
+            <a href="index.html">Home</a>
+          </nav>
+        </header>
+
+        <p class="intro">Convert between Indian Rupees (INR), US Dollars (USD), Euros (EUR), British Pounds (GBP), and Japanese Yen (JPY).</p>
+
+        <div class="converter-form">
+          <label class="field">
+            <div class="field-header">
+              <span>Amount</span>
+              <button class="text-link-btn" id="swap-btn" type="button">Swap</button>
+            </div>
+            <input id="amount-input" type="number" step="any" placeholder="0" />
+          </label>
+
+          <div class="converter-currencies">
+            <div class="currency-pair">
+              <label class="field">
+                <span>From</span>
+                <select id="from-currency">
+                  <option value="USD">USD — US Dollar</option>
+                  <option value="INR">INR — Indian Rupee</option>
+                  <option value="EUR">EUR — Euro</option>
+                  <option value="GBP">GBP — British Pound</option>
+                  <option value="JPY">JPY — Japanese Yen</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>To</span>
+                <select id="to-currency">
+                  <option value="INR">INR — Indian Rupee</option>
+                  <option value="USD">USD — US Dollar</option>
+                  <option value="EUR">EUR — Euro</option>
+                  <option value="GBP">GBP — British Pound</option>
+                  <option value="JPY">JPY — Japanese Yen</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="converter-actions">
+            <button class="convert-button" id="convert-btn" type="button">Convert</button>
+          </div>
+
+          <label class="field">
+            <div class="field-header">
+              <span>Rate (1 <span id="rate-base">USD</span> = <span id="rate-quote">INR</span>)</span>
+              <label class="checkbox-label">
+                <input type="checkbox" id="live-rate-checkbox" />
+                <span>Fresh from API</span>
+              </label>
+            </div>
+            <input id="rate-input" type="number" step="any" placeholder="83.50" />
+          </label>
+        </div>
+
+        <div class="conversion-output" id="conversion-output" aria-live="polite">
+          <div class="output-top-row">
+            <span class="output-label">Result</span>
+            <button class="small-action" id="copy-btn" type="button">Copy</button>
+          </div>
+          <strong id="output-value">Ready to convert</strong>
+          <span id="output-detail">Enter an amount and a rate to convert.</span>
+        </div>
+
+        <footer class="calculator-footer">
+          <span>Client-side only</span>
+          <span class="keyboard-hint"><a href="index.html">All tools</a></span>
+        </footer>
+      </section>
+    </main>
+    <script src="currency.js"></script>
+  </body>
+</html>

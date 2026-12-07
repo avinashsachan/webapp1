@@ -13,6 +13,7 @@ It includes the product-level overview and a spec for each page of the applicati
 | [prompt-calculator.md](prompt-calculator.md) | Prompt Calculator (`prompt-calculator.html`) | `prompt-calculator.html`, `prompt-calculator.js` |
 | [unix-time.md](unix-time.md) | Unix Time converter (`timestamp.html`) | `timestamp.html`, `timestamp.js` |
 | [base64.md](base64.md) | Base64 encoder/decoder (`base64.html`) | `base64.html`, `base64.js` |
+| [currency.md](currency.md) | Currency converter (`currency.html`) | `currency.html`, `currency.js` |
 | [json-yaml.md](json-yaml.md) | JSON ↔ YAML converter (`json-yaml.html`) | `json-yaml.html`, `json-yaml.js` |
 | [snake.md](snake.md) | Snake game (`snake.html`) | `snake.html`, `snake.js` |
 | [tetris.md](tetris.md) | Tetris game (`tetris.html`) | `tetris.html`, `tetris.js` |

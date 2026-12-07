@@ -101,11 +101,13 @@ The default image and container name is `gnoc-suite`. The default URL is
 ## 7. Acceptance criteria
 
 - The tools hub page loads at `/` (`index.html`) displaying all available utilities as interactive cards.
+- The currency converter page loads at `/currency.html` and converts between INR, USD, EUR, GBP, and JPY.
 - The calculator page loads at `/cal.html` and performs the supported arithmetic operations.
 - The prompt calculator page loads at `/prompt-calculator.html` and evaluates supported expressions without executing arbitrary code.
 - The timestamp page loads at `/timestamp.html` and performs both conversion directions.
 - The Base64 page loads at `/base64.html` and performs encoding and decoding.
 - The JSON/YAML page loads at `/json-yaml.html` and performs both conversion directions.
+- The currency page converts between INR, USD, EUR, GBP, and JPY.
 - Navigation links work from all pages back to the hub and between tools.
 - The application can be built and started with `bash build.sh`.
 - The running container responds successfully at the configured HTTP URL.

@@ -2,9 +2,10 @@
 
 GNOC Suite is a static browser app: a tools hub, a calculator, a prompt-based
 arithmetic calculator, a Unix time converter, a Base64 converter, a JSON ↔ YAML
-converter, and two games (Snake,
-Tetris). It is plain HTML, CSS, and browser JavaScript. It is served by Nginx in a
-container, and by GitHub Pages on pushes to `main`.
+converter, a multi-currency converter (INR, USD, EUR, GBP, JPY), and four games
+(Snake, Tetris, Space Impact, and Tic-Tac-Toe). It is plain HTML, CSS, and browser
+JavaScript. It is served by Nginx in a container, and by GitHub Pages on pushes to
+`main`.
 
 ## Hard constraints
 

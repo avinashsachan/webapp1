@@ -313,6 +313,30 @@ textarea:focus {
   cursor: pointer;
 }
 
+select {
+  width: 100%;
+  padding: 0 15px;
+  border: 1px solid var(--panel-edge);
+  border-radius: 14px;
+  outline: none;
+  background: var(--display);
+  color: var(--text);
+  font: 500 0.95rem "Courier New", Courier, monospace;
+  min-height: 55px;
+  cursor: pointer;
+}
+
+select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(182, 232, 106, 0.1);
+}
+
+.currency-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
 .converter-actions {
   display: grid;
   grid-template-columns: 1fr 1fr;
